@@ -1,0 +1,92 @@
+; Top Design: "Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim2:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim2:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+; Library Name: Hybrid_Coupler_lib
+; Cell Name: Hybrid_Coupler_EM_optim
+; View Name: emModel
+define Hybrid_Coupler_EM_optim ( P1  P2  P3  P4  ref=0 ) 
+parameters  W1=0.34043 mm  L1=0.471381 mm  W0=0.424635 mm  L0=0.222819 mm  W2=0.161248 mm  Li=1.12529 mm 
+; MomCmpt model has node 0 as implicit reference. Ref node will be ignored and assumed to be grounded!
+em_data_name="Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim:emModel"
+em_data_p3="L0"
+em_data_v3=L0
+em_data_p1="L1"
+em_data_v1=L1
+em_data_p5="Li"
+em_data_v5=Li
+em_data_p2="W0"
+em_data_v2=W0
+em_data_p0="W1"
+em_data_v0=W1
+em_data_p4="W2"
+em_data_v4=W2
+MomCmpt:em_data  P1 P2 P3 P4 \
+    name=em_data_name \
+    paramFile="" \
+    modelFile="D:/Matriz de Butler/Hybrid_Coupler_wrk/Hybrid_Coupler_lib/%Hybrid_%Coupler_%E%M_optim/em%Model/model.ndx" \
+    p3="L0" v3=L0 v3_Resolution=0.0001 mil \
+    p1="L1" v1=L1 v1_Resolution=0.0001 mil \
+    p5="Li" v5=Li v5_Resolution=0.0001 mil \
+    p2="W0" v2=W0 v2_Resolution=0.0001 mil \
+    p0="W1" v0=W1 v0_Resolution=0.0001 mil \
+    p4="W2" v4=W2 v4_Resolution=0.0001 mil \
+    ModelReuse=1 \
+    ModelType="MOMMW" \
+    ExtrapolationMode="linear" \
+    EnforcePassivity=-1
+end Hybrid_Coupler_EM_optim
+
+Hybrid_Coupler_EM_optim:X1  N__21 N__13 N__14 N__17 W1=W1 mm L1=L1 mm W0=W0 mm L0=L0 mm W2=W2 mm Li=Li mm 
+
+W1=0.340431 opt{ 0.17 to 0.511 }
+L1=0.471382 opt{ 0.236 to 0.707 }
+W0=0.424717 opt{ 0.212 to 0.637 }
+L0=0.222833 opt{ 0.111 to 0.334 }
+W2=0.161238 opt{ 0.0806 to 0.242 }
+Li=1.12483 opt{ 0.563 to 1.69 }
+Z0=50 Ohm
+
+Optim:"Optim1" OptimType="DFP" ErrorForm="L2" SAProgressReport=0 MaxIters=100 P=2 DesiredError=0.0 StatusLevel=4 FinalAnalysis="None" NormalizeGoals=yes SetBestValues=yes SaveSolns=yes SaveGoals=yes SaveOptimVars=no UpdateDataset=yes SaveNominal=no SaveAllIterations=no UseAllOptVars=yes UseAllGoals=yes SaveCurrentEF=no InitialTempControlMode=0 SANumTrialsPerIter=10 NumShootsPerIter=20 SATempControlAlpha=0.8 CoranaSkip=0.0 EnableCockpit=yes NormalizeError=yes SaveAllTrials=no UseAdvTermCriteria=no CostRelativeTol=1.0e-8 LimitOfContSmallImprovement=5 
+
+OptimGoal:OptimGoal3 Expr="dB(S31)" SimInstanceName="SP1" Weight=1 \
+IndepVar[1]="freq" \
+SpecLimitLine[1]="OptimGoal3_limit1" 
+SpecLimitLine:"OptimGoal3_limit1" Type="LessThan" Max=-20 Weight=1 \
+IndepVar[1]="freq" IndepMin[1]=75 GHz IndepMax[1]=81 GHz 
+OptimGoal:OptimGoal5 Expr="phase(S21/S41)" SimInstanceName="SP1" Weight=1 \
+SpecLimitLine[1]="OptimGoal5_limit1" 
+SpecLimitLine:"OptimGoal5_limit1" Type="EqualTo" Min=90 Max=90 Weight=1 
+OptimGoal:OptimGoal4 Expr="dB(S41)" SimInstanceName="SP1" Weight=1 \
+IndepVar[1]="freq" \
+SpecLimitLine[1]="OptimGoal4_limit1" 
+SpecLimitLine:"OptimGoal4_limit1" Type="Inside" Min=-3.05 Max=-3 Weight=1 \
+IndepVar[1]="freq" IndepMin[1]=75 GHz IndepMax[1]=81 GHz 
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=60 GHz Stop=90 GHz Step=0.5 GHz 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+OptimGoal:OptimGoal2 Expr="dB(S21)" SimInstanceName="SP1" Weight=1 \
+IndepVar[1]="freq" \
+SpecLimitLine[1]="OptimGoal2_limit1" 
+SpecLimitLine:"OptimGoal2_limit1" Type="Inside" Min=-3.05 Max=-3 Weight=1 \
+IndepVar[1]="freq" IndepMin[1]=75 GHz IndepMax[1]=81 GHz 
+OptimGoal:OptimGoal1 Expr="dB(S11)" SimInstanceName="SP1" Weight=1 \
+IndepVar[1]="freq" \
+SpecLimitLine[1]="OptimGoal1_limit1" 
+SpecLimitLine:"OptimGoal1_limit1" Type="LessThan" Max=-20 Weight=1 \
+IndepVar[1]="freq" IndepMin[1]=75 GHz IndepMax[1]=81 GHz 
+Port:TermG4  N__17 0 Num=4 Z=Z0 Noise=yes 
+Port:TermG3  N__14 0 Num=3 Z=Z0 Noise=yes 
+Port:TermG2  N__13 0 Num=2 Z=Z0 Noise=yes 
+Port:TermG1  N__21 0 Num=1 Z=Z0 Noise=yes 

@@ -1,0 +1,19 @@
+Simulation Messages
+
+Error detected by hpeesofsim during netlist parsing.
+    ADS-syntax parser error in `<ADS netlist>', line 77:
+        syntax error, unexpected end of file
+
+Status / Summary
+
+
+hpeesofsim (*) 630.shp Jul  1 2025, MINT version 5
+    (64-bit windows built: Tue Jul 01, 2025 18:06:08 -0700)
+
+***** Simulation started at Wed Apr  8 15:23:42 2026
+      Running on host: "DESKTOP-O13VQ4H"
+      In Directory: "C:\Users\Lugipersonal\OneDrive\Documentos\Matriz de Butler\Matriz_8x8_versao2_wrk\data"
+      Process ID: 14384
+--------------------
+Simulation terminated due to error.
+--------------------

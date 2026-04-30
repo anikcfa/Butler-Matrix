@@ -1,0 +1,124 @@
+; Top Design: "Matriz_16x16_lib:Matriz_16x16:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="Matriz_16x16_lib:Matriz_16x16:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+; Library Name: Matriz_16x16_lib
+; Cell Name: Acoplador
+; View Name: schematic
+define Acoplador ( P1  P2  P3  P4 ) 
+;parameters 
+TLIN:TL13  P2 P1 Z=Z0/sqrt(2)Ohm E=90 F=Freq GHz 
+TLIN:TL10  P2 P4 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL14  P4 P3 Z=Z0/sqrt(2)Ohm E=90 F=Freq GHz 
+TLIN:TL9  P1 P3 Z=Z0 Ohm E=90 F=Freq GHz 
+
+Freq=78.5
+Z0=50
+theta_0=60
+end Acoplador
+
+
+Z0=50
+Freq=78.5
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=60 GHz Stop=90 GHz Step=0.5 GHz 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+Port:TermG1  N__0 0 Num=1 Z=Z0 Ohm Noise=yes 
+Port:TermG2  N__138 0 Num=3 Z=Z0 Ohm Noise=yes 
+Port:TermG3  N__197 0 Num=5 Z=Z0 Ohm Noise=yes 
+Port:TermG4  N__152 0 Num=7 Z=Z0 Ohm Noise=yes 
+Port:TermG5  N__195 0 Num=9 Z=Z0 Ohm Noise=yes 
+Port:TermG6  N__146 0 Num=11 Z=Z0 Ohm Noise=yes 
+Port:TermG7  N__185 0 Num=13 Z=Z0 Ohm Noise=yes 
+Port:TermG8  N__168 0 Num=15 Z=Z0 Ohm Noise=yes 
+Port:TermG9  N__8 0 Num=17 Z=Z0 Ohm Noise=yes 
+Port:TermG10  N__137 0 Num=19 Z=Z0 Ohm Noise=yes 
+Port:TermG11  N__196 0 Num=21 Z=Z0 Ohm Noise=yes 
+Port:TermG12  N__151 0 Num=23 Z=Z0 Ohm Noise=yes 
+Port:TermG13  N__194 0 Num=25 Z=Z0 Ohm Noise=yes 
+Port:TermG14  N__149 0 Num=27 Z=Z0 Ohm Noise=yes 
+Port:TermG15  N__129 0 Num=29 Z=Z0 Ohm Noise=yes 
+Port:TermG16  N__169 0 Num=31 Z=Z0 Ohm Noise=yes 
+Port:TermG19  N__180 0 Num=6 Z=Z0 Ohm Noise=yes 
+Port:TermG18  N__108 0 Num=4 Z=Z0 Ohm Noise=yes 
+TLIN:TL3  N__190 N__191 Z=Z0 Ohm E=33.75 F=Freq GHz 
+TLIN:TL5  N__178 N__174 Z=Z0 Ohm E=22.5 F=Freq GHz 
+Acoplador:X29  N__108 N__107 N__109 N__110 
+TLIN:TL2  N__193 N__199 Z=Z0 Ohm E=11.25 F=Freq GHz 
+TLIN:TL1  N__45 N__182 Z=Z0 Ohm E=78.75 F=Freq GHz 
+Acoplador:X26  N__136 N__142 N__140 N__141 
+Acoplador:X28  N__105 N__117 N__115 N__116 
+Acoplador:X27  N__143 N__144 N__111 N__139 
+Acoplador:X25  N__137 N__139 N__138 N__123 
+TLIN:TL4  N__189 N__186 Z=Z0 Ohm E=56.25 F=Freq GHz 
+Acoplador:X24  N__145 N__149 N__136 N__146 
+Acoplador:X23  N__130 N__131 N__118 N__132 
+Port:TermG17  N__127 0 Num=2 Z=Z0 Ohm Noise=yes 
+Acoplador:X31  N__114 N__167 N__110 N__112 
+Acoplador:X30  N__103 N__105 N__101 N__106 
+Acoplador:X22  N__125 N__121 N__119 N__122 
+Acoplador:X19  N__173 N__175 N__180 N__156 
+TLIN:TL6  N__147 N__179 Z=Z0 Ohm E=22.5 F=Freq GHz 
+Port:TermG20  N__153 0 Num=24 Z=Z0 Ohm Noise=yes 
+Port:TermG21  N__135 0 Num=10 Z=Z0 Ohm Noise=yes 
+Port:TermG22  N__117 0 Num=12 Z=Z0 Ohm Noise=yes 
+Port:TermG23  N__177 0 Num=30 Z=Z0 Ohm Noise=yes 
+Port:TermG24  N__157 0 Num=16 Z=Z0 Ohm Noise=yes 
+Port:TermG25  N__126 0 Num=18 Z=Z0 Ohm Noise=yes 
+Port:TermG26  N__109 0 Num=20 Z=Z0 Ohm Noise=yes 
+Port:TermG27  N__173 0 Num=22 Z=Z0 Ohm Noise=yes 
+Port:TermG28  N__56 0 Num=8 Z=Z0 Ohm Noise=yes 
+Port:TermG29  N__134 0 Num=26 Z=Z0 Ohm Noise=yes 
+Port:TermG30  N__116 0 Num=28 Z=Z0 Ohm Noise=yes 
+Port:TermG31  N__160 0 Num=14 Z=Z0 Ohm Noise=yes 
+Port:TermG32  N__158 0 Num=32 Z=Z0 Ohm Noise=yes 
+TLIN:TL7  N__184 N__156 Z=Z0 Ohm E=45 F=Freq GHz 
+Acoplador:X20  N__133 N__134 N__125 N__135 
+TLIN:TL8  N__183 N__172 Z=Z0 Ohm E=45 F=Freq GHz 
+Acoplador:X21  N__126 N__132 N__127 N__124 
+Acoplador:X10  N__147 N__150 N__181 N__161 
+TLIN:TL9  N__164 N__98 Z=Z0 Ohm E=78.75 F=Freq GHz 
+Acoplador:X12  N__168 N__155 N__169 N__98 
+Acoplador:X9  N__150 N__157 N__163 N__158 
+TLIN:TL10  N__162 N__46 Z=Z0 Ohm E=67.5 F=Freq GHz 
+Acoplador:X17  N__171 N__184 N__174 N__176 
+TLIN:TL11  N__163 N__159 Z=Z0 Ohm E=45 F=Freq GHz 
+Acoplador:X18  N__183 N__177 N__176 N__160 
+TLIN:TL12  N__165 N__170 Z=Z0 Ohm E=67.5 F=Freq GHz 
+TLIN:TL13  N__154 N__120 Z=Z0 Ohm E=11.25 F=Freq GHz 
+Acoplador:X11  N__159 N__162 N__148 N__143 
+TLIN:TL14  N__113 N__161 Z=Z0 Ohm E=45 F=Freq GHz 
+Acoplador:X7  N__103 N__188 N__179 N__189 
+TLIN:TL15  N__144 N__145 Z=Z0 Ohm E=33.75 F=Freq GHz 
+Acoplador:X5  N__188 N__196 N__190 N__197 
+Acoplador:X8  N__191 N__121 N__187 N__178 
+TLIN:TL16  N__123 N__140 Z=Z0 Ohm E=56.25 F=Freq GHz 
+Acoplador:X6  N__129 N__186 N__185 N__187 
+Acoplador:X2  N__198 N__195 N__199 N__194 
+TLIN:TL17  N__133 N__131 Z=Z0 Ohm E=45 F=Freq GHz 
+Acoplador:X4  N__171 N__198 N__128 N__182 
+Acoplador:X3  N__193 N__181 N__192 N__34 
+Acoplador:X1  N__0 N__45 N__8 N__192 
+TLIN:TL18  N__119 N__124 Z=Z0 Ohm E=45 F=Freq GHz 
+TLIN:TL19  N__128 N__122 Z=Z0 Ohm E=67.5 F=Freq GHz 
+TLIN:TL20  N__118 N__141 Z=Z0 Ohm E=22.5 F=Freq GHz 
+Acoplador:X16  N__175 N__142 N__172 N__170 
+TLIN:TL21  N__114 N__115 Z=Z0 Ohm E=45 F=Freq GHz 
+Acoplador:X13  N__46 N__164 N__167 N__166 
+TLIN:TL22  N__112 N__111 Z=Z0 Ohm E=22.5 F=Freq GHz 
+Acoplador:X14  N__151 N__166 N__152 N__154 
+TLIN:TL23  N__107 N__106 Z=Z0 Ohm E=45 F=Freq GHz 
+Acoplador:X15  N__155 N__165 N__120 N__130 
+TLIN:TL24  N__34 N__101 Z=Z0 Ohm E=67.5 F=Freq GHz 
+Acoplador:X32  N__56 N__113 N__153 N__148 

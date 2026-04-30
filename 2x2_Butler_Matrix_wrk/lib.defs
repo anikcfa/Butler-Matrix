@@ -1,0 +1,4 @@
+INCLUDE $HPEESOF_DIR/oalibs/analog_rf.defs
+INCLUDE $HPEESOF_DIR/oalibs/dsp.defs
+DEFINE 2x2_Butler_Matrix_lib 2x2_Butler_Matrix_lib
+ASSIGN 2x2_Butler_Matrix_lib libMode shared

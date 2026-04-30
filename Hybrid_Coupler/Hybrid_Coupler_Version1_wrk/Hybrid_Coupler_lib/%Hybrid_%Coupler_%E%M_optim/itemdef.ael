@@ -1,0 +1,7 @@
+create_item("Hybrid_Coupler_EM_optim","Hybrid_Coupler_EM_optim","X",16,-1,NULL,"Component Parameters",NULL,"%43?global %;%d:%t %# %44?0%:%31?%C%:_net%c%;%;%e %b%r%8?%29?%:%30?%p %:%k%?[%1i]%;=%p %;%;%;%e%e","Hybrid_Coupler_EM_optim","%t%b%r%38?%:\n%30?%s%:%k%?[%1i]%;=%s%;%;%e%e%;","",3,NULL,0,
+create_parm("W1","Subnetwork 0.34043 mm",66560,"StdFormSet",5,prm("StdForm","0.34043 mm")),
+create_parm("L1","Subnetwork 0.471381 mm",66560,"StdFormSet",5,prm("StdForm","0.471381 mm")),
+create_parm("W0","Subnetwork 0.424635 mm",66560,"StdFormSet",5,prm("StdForm","0.424635 mm")),
+create_parm("L0","Subnetwork 0.222819 mm",66560,"StdFormSet",5,prm("StdForm","0.222819 mm")),
+create_parm("W2","Subnetwork 0.161248 mm",66560,"StdFormSet",5,prm("StdForm","0.161248 mm")),
+create_parm("Li","Subnetwork 1.12529 mm",66560,"StdFormSet",5,prm("StdForm","1.12529 mm")));

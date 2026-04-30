@@ -1,0 +1,48 @@
+; Top Design: "Matrix_4x4_versao3_lib:Matriz_4x4:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="Matrix_4x4_versao3_lib:Matriz_4x4:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+
+Freq=78.5
+Z0=50
+theta_0=60
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=60 GHz Stop=90 GHz Step=0.5 GHz 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+Port:TermG1  N__14 0 Num=1 Z=Z0 Ohm Noise=yes 
+Port:TermG2  N__1 0 Num=2 Z=Z0 Ohm Noise=yes 
+Port:TermG3  N__15 0 Num=3 Z=Z0 Ohm Noise=yes 
+Port:TermG4  N__3 0 Num=4 Z=Z0 Ohm Noise=yes 
+Port:TermG5  N__0 0 Num=5 Z=Z0 Ohm Noise=yes 
+Port:TermG6  N__5 0 Num=6 Z=Z0 Ohm Noise=yes 
+Port:TermG7  N__20 0 Num=7 Z=Z0 Ohm Noise=yes 
+Port:TermG8  N__7 0 Num=8 Z=Z0 Ohm Noise=yes 
+TLIN:TL1  N__14 N__12 Z=Z0/sqrt(2) Ohm E=90 F=Freq GHz 
+TLIN:TL2  N__15 N__11 Z=Z0/sqrt(2) Ohm E=90 F=Freq GHz 
+TLIN:TL3  N__12 N__11 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL4  N__14 N__15 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL5  N__12 N__17 Z=Z0 Ohm E=45 F=Freq GHz 
+TLIN:TL6  N__17 N__8 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL7  N__17 N__1 Z=Z0/sqrt(2) Ohm E=90 F=Freq GHz 
+TLIN:TL8  N__8 N__5 Z=Z0/sqrt(2) Ohm E=90 F=Freq GHz 
+TLIN:TL9  N__1 N__5 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL10  N__0 N__20 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL11  N__0 N__8 Z=Z0/sqrt(2) Ohm E=90 F=Freq GHz 
+TLIN:TL12  N__20 N__18 Z=Z0/sqrt(2) Ohm E=90 F=Freq GHz 
+TLIN:TL13  N__8 N__18 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL14  N__11 N__4 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL15  N__11 N__3 Z=Z0/sqrt(2) Ohm E=90 F=Freq GHz 
+TLIN:TL16  N__4 N__7 Z=Z0/sqrt(2) Ohm E=90 F=Freq GHz 
+TLIN:TL17  N__3 N__7 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL18  N__18 N__4 Z=Z0 Ohm E=45 F=Freq GHz 

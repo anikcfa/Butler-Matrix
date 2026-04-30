@@ -1,0 +1,93 @@
+; Top Design: "Matriz_4x4_lib:Matriz_4x4:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="Matriz_4x4_lib:Matriz_4x4:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+; Library Name: Matriz_4x4_lib
+; Cell Name: Acoplador
+; View Name: schematic
+define Acoplador ( P1  P2  P3  P4 ) 
+;parameters 
+TLIN:TL3  N__7 P1 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL13  N__4 N__7 Z=Z0/sqrt(2)Ohm E=90 F=Freq GHz 
+TLIN:TL10  N__4 N__5 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL14  N__5 N__6 Z=Z0/sqrt(2)Ohm E=90 F=Freq GHz 
+TLIN:TL9  N__7 N__6 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL4  N__6 P3 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL15  P2 N__4 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL16  P4 N__5 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+
+Freq=78.5
+Z0=50
+theta_0=60
+end Acoplador
+
+; Library Name: Matriz_4x4_lib
+; Cell Name: Crossover
+; View Name: schematic
+define Crossover ( P1  P2  P3  P4 ) 
+;parameters 
+
+Freq=78.5
+Z0=50
+theta_0=60
+TLIN:TL3  N__11 P1 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL4  N__9 P3 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL20  N__4 N__10 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL19  N__10 N__7 Z=Z0/sqrt(2)Ohm E=90 F=Freq GHz 
+TLIN:TL16  N__7 N__6 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL15  N__5 N__8 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL9  N__11 N__9 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL10  N__8 N__6 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL18  N__4 N__5 Z=Z0/sqrt(2)Ohm E=90 F=Freq GHz 
+TLIN:TL17  N__5 N__7 Z=Z0 Ohm E=90 F=Freq GHz 
+TLIN:TL13  N__8 N__11 Z=Z0/sqrt(2)Ohm E=90 F=Freq GHz 
+TLIN:TL14  N__6 N__9 Z=Z0/sqrt(2)Ohm E=90 F=Freq GHz 
+TLIN:TL21  P2 N__4 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL22  P4 N__10 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+end Crossover
+
+Port:TermG1  N__7 0 Num=1 Z=Z0 Ohm Noise=yes 
+Acoplador:X1  N__17 N__30 N__14 N__29 
+Port:TermG2  N__4 0 Num=3 Z=Z0 Ohm Noise=yes 
+Port:TermG3  N__3 0 Num=2 Z=Z0 Ohm Noise=yes 
+Port:TermG4  N__1 0 Num=4 Z=Z0 Ohm Noise=yes 
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=60 GHz Stop=90 GHz Lin=1001 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+
+Freq=78.5
+Z0=50
+theta_0=60
+Crossover:X6  N__29 N__16 N__11 N__33 
+Acoplador:X3  N__20 N__16 N__21 N__6 
+Port:TermG5  N__10 0 Num=5 Z=Z0 Ohm Noise=yes 
+Port:TermG7  N__13 0 Num=7 Z=Z0 Ohm Noise=yes 
+Acoplador:X4  N__31 N__2 N__11 N__15 
+Acoplador:X5  N__33 N__28 N__19 N__36 
+Crossover:X7  N__15 N__28 N__34 N__26 
+Port:TermG6  N__27 0 Num=6 Z=Z0 Ohm Noise=yes 
+Port:TermG8  N__12 0 Num=8 Z=Z0 Ohm Noise=yes 
+TLIN:TL1  N__30 N__31 Z=Z0 Ohm E=45 F=Freq GHz 
+TLIN:TL2  N__6 N__19 Z=Z0 Ohm E=45 F=Freq GHz 
+TLIN:TL3  N__7 N__17 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL4  N__4 N__14 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL5  N__10 N__20 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL6  N__13 N__21 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL7  N__9 N__27 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL8  N__25 N__12 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL9  N__23 N__1 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL10  N__2 N__3 Z=Z0 Ohm E=theta_0 F=Freq GHz 
+TLIN:TL11  N__26 N__9 Z=Z0 Ohm E=270 F=Freq GHz 
+TLIN:TL12  N__36 N__25 Z=Z0 Ohm E=270 F=Freq GHz 
+TLIN:TL13  N__34 N__23 Z=Z0 Ohm E=180 F=Freq GHz 

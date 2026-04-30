@@ -1,0 +1,16 @@
+
+hpeesofsim (*) 630.shp Jul  1 2025, MINT version 5
+    (64-bit windows built: Tue Jul 01, 2025 18:06:08 -0700)
+
+***** Simulation started at Fri Mar 20 08:39:48 2026
+      Running on host: "DESKTOP-O13VQ4H"
+      In Directory: "C:\Users\Lugipersonal\OneDrive\Documentos\Matriz de Butler\Matriz_4x4_wrk\data"
+      Process ID: 6108
+
+
+SP SP1[1] <Matriz_4x4_lib:Matriz_4x4:schematic>   freq=(60 GHz->90 GHz)
+
+
+Resource usage:
+  Total stopwatch time     =    49.02 seconds.
+

@@ -1,0 +1,33 @@
+Momentum Server logfile: momServer.log
+
+EM Model generation from "Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim:emModel"
+  parameterNames = list("W1","L1","W0","L0","W2","Li","Substrate","MeshDensity")
+  parameterValues = list("0.00034043112","0.00047138336","0.00042471594","0.0002228342","0.0001612392","0.00112482884","definedInState","20")
+  topLevel design name = "Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim2:schematic"
+  instance name = "X1.em_data"
+  processID = "54895@127.0.0.1:hpeesofsim:_unique52310_4"
+  visible = TRUE
+Connected to external process by processID
+..handle = 18
+..pid = 54895@127.0.0.1:hpeesofsim:_unique52310_4
+..name = hpeesofsim
+Creating work design Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim:layout_hpeesofsim
+..new work design opened
+..inserting instance of Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim:layout
+..promoting instance pins and ports
+Successfully created the work design
+Successfully created the associated schematic of the work design
+Starting EM simulation for design: Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim:layout_hpeesofsim
+  Contains instance of : Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim:layout
+  EM setup view name   : emSetup_hpeesofsim
+  EM model design name   : Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim:emModel
+..disable simulation log popup
+..simulation M260423232827 started
+..simulation M260423232827 ended
+EM simulation finished successfully
+..adding new data to EM model view: Success Added simulation data.
+..deleting layout_hpeesofsim view for work design
+..deleting schematic_hpeesofsim view for work design
+..deleting emSetup_hpeesofsim view for work design
+..deleting simulation directory for work design
+..sending DONE to parent

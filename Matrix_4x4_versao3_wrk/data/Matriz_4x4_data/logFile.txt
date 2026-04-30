@@ -1,0 +1,16 @@
+
+hpeesofsim (*) 630.shp Jul  1 2025, MINT version 5
+    (64-bit windows built: Tue Jul 01, 2025 18:06:08 -0700)
+
+***** Simulation started at Fri Mar 13 10:40:51 2026
+      Running on host: "DESKTOP-O13VQ4H"
+      In Directory: "C:\Users\Lugipersonal\OneDrive\Documentos\Matriz de Butler\Matrix_4x4_versao3_wrk\data"
+      Process ID: 18304
+
+
+SP SP1[1] <Matrix_4x4_versao3_lib:Matriz_4x4:schematic>   freq=(60 GHz->90 GHz)
+
+
+Resource usage:
+  Total stopwatch time     =     1.24 seconds.
+

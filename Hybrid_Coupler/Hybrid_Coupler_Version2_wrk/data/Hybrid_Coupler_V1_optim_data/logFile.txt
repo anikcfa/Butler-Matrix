@@ -1,0 +1,59 @@
+
+hpeesofsim (*) 630.shp Jul  1 2025, MINT version 5
+    (64-bit windows built: Tue Jul 01, 2025 18:06:08 -0700)
+
+***** Simulation started at Tue Apr 28 15:55:49 2026
+      Running on host: "DESKTOP-DDUT25J"
+      In Directory: "D:\Matriz de Butler\Hybrid_Coupler\Hybrid_Coupler_Version2_wrk\data"
+      Process ID: 12248
+
+
+OPTIM Optim1[1] <Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_optim:schematic>  optIter=(0->100)
+Warning detected by hpeesofsim during Nominal Optimization `Optim1'.
+    Variable `L3' 
+     OPT variable initial value (0.000363309) is out of min-max range [0.1, 0.5]. 
+     Resetting the range...
+
+Warning detected by hpeesofsim during Nominal Optimization `Optim1'.
+    Variable `W3' 
+     OPT variable initial value (0.000704373) is out of min-max range [0.3, 0.9]. 
+     Resetting the range...
+
+Warning detected by hpeesofsim during Nominal Optimization `Optim1'.
+    Variable `L2' 
+     OPT variable initial value (0.000760742) is out of min-max range [0.3, 0.9]. 
+     Resetting the range...
+
+Warning detected by hpeesofsim during Nominal Optimization `Optim1'.
+    Variable `L1' 
+     OPT variable initial value (0.00013347) is out of min-max range [0.01, 0.5]. 
+     Resetting the range...
+
+Warning detected by hpeesofsim during Nominal Optimization `Optim1'.
+    Variable `W1' 
+     OPT variable initial value (0.000339941) is out of min-max range [0.1, 0.5]. 
+     Resetting the range...
+
+Optim1: Seed = 1186726919
+
+SP Optim1[1].SP1[0] <Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_optim:schematic>  optIter=0  freq=(60 GHz->90 GHz)
+
+Error detected by hpeesofsim during Nominal Optimization `Optim1'.
+    OptimGoal/YieldSpec result value not of type real or int
+
+Error detected by hpeesofsim during Nominal Optimization `Optim1'.
+    'Optim1[1]': circuit simulation fails. 
+
+Error detected by hpeesofsim during Nominal Optimization `Optim1'.
+    Optim1[1] can't do cost evaluation. 
+
+Error detected by hpeesofsim during Nominal Optimization `Optim1'.
+
+
+-------------------------------------------------------------------------------
+Simulation finished with errors.
+-------------------------------------------------------------------------------
+
+Resource usage:
+  Total stopwatch time     =     1.32 seconds.
+

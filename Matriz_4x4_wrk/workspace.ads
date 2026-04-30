@@ -1,0 +1,45 @@
+<ADSWorkspace Revision="10" Version="100">
+    <Workspace Name="">
+        <LibraryDefs Name="lib.defs" />
+        <ConfigFile Name="de_sim.cfg" />
+        <ConfigFile Name="hpeesofsim.cfg" />
+        <Preferences Name="layout.prf" />
+        <Preferences Name="schematic.prf" />
+        <Library Name="ads_standard_layers" />
+        <Library Name="ads_schematic_layers" />
+        <Library Name="empro_standard_layers" />
+        <Library Name="ads_builtin" />
+        <Library Name="ads_standard_layers_ic" />
+        <Library Name="ads_schematic_layers_ic" />
+        <Library Name="ads_schematic_ports_ic" />
+        <Library Name="ads_rflib" />
+        <Library Name="ads_sources" />
+        <Library Name="ads_simulation" />
+        <Library Name="ads_tlines" />
+        <Library Name="ads_bondwires" />
+        <Library Name="ads_datacmps" />
+        <Library Name="ads_behavioral" />
+        <Library Name="ads_textfonts" />
+        <Library Name="ads_common_cmps" />
+        <Library Name="ads_designs" />
+        <Library Name="ads_pelib" />
+        <Library Name="ads_serdes_ref_channel" />
+        <Library Name="ads_quantum" />
+        <Library Name="Simulation_Sequencing" />
+        <Library Name="Matriz_4x4_lib" />
+        <ConfigFile Name="dds.cfg" />
+        <Log Name="netlist.log" />
+        <Log Name="search_history.log" />
+        <Preferences Name="Matriz_4x4_lib_lay.prf" />
+        <Dataset Name="Matriz_4x4.ds" />
+        <Data_Files Name="Matriz_4x4.ds" />
+        <Data_Files Name="Matriz_4x4_data\logFile.txt" />
+        <Cell Name="Matriz_4x4_lib:Matriz_4x4" />
+        <Dataset Name="Acoplador_component.ds" />
+        <Data_Files Name="Acoplador_component.ds" />
+        <Data_Files Name="Acoplador_component_data\logFile.txt" />
+        <Data_Display Name="Matriz_4x4.dds" />
+        <Cell Name="Matriz_4x4_lib:Acoplador" />
+        <Cell Name="Matriz_4x4_lib:Crossover" />
+    </Workspace>
+</ADSWorkspace>

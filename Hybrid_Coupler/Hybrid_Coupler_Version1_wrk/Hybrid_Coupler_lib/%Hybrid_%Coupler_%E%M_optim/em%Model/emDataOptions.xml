@@ -1,0 +1,14 @@
+<emDataViewOptions>
+  <version major="1" minor="2"/>
+  <Options enforcePassivity="DuringExtrapolation" extrapolationMode="Linear" portTerminalPinsNetlistMode="Shorted" symbolNetlistMode="All pins"/>
+  <cellParameters useInterpolation="no">
+    <parameters>
+      <cellParameter delta="0.656168 mil" name="W1" resolution="0.0001 mil"/>
+      <cellParameter delta="0.656168 mil" name="L1" resolution="0.0001 mil"/>
+      <cellParameter delta="0.656168 mil" name="W0" resolution="0.0001 mil"/>
+      <cellParameter delta="0.656168 mil" name="L0" resolution="0.0001 mil"/>
+      <cellParameter delta="0.656168 mil" name="W2" resolution="0.0001 mil"/>
+      <cellParameter delta="0.656168 mil" name="Li" resolution="0.0001 mil"/>
+    </parameters>
+  </cellParameters>
+</emDataViewOptions>

@@ -1,0 +1,4 @@
+INCLUDE $HPEESOF_DIR/oalibs/analog_rf.defs
+INCLUDE $HPEESOF_DIR/oalibs/dsp.defs
+DEFINE Hybrid_Coupler_Version2_lib Hybrid_Coupler_Version2_lib
+ASSIGN Hybrid_Coupler_Version2_lib libMode shared

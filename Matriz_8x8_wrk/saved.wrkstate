@@ -1,0 +1,8 @@
+<!DOCTYPE SaveWorkspaceState>
+<SaveWorkspaceState>
+    <Windows>
+        <Schematic cell="Matriz_8x8" geom="1,1,2,1154,800,857,706,1366,768" height="715" lib="Matriz_8x8_lib" view="schematic" width="1366" x1="-891" y1="-776"/>
+        <DDS name="Matriz_8x8.dds"/>
+    </Windows>
+    <MainWindowTab tab="1"/>
+</SaveWorkspaceState>

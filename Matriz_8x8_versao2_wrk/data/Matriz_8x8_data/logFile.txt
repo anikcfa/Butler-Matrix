@@ -1,0 +1,16 @@
+
+hpeesofsim (*) 630.shp Jul  1 2025, MINT version 5
+    (64-bit windows built: Tue Jul 01, 2025 18:06:08 -0700)
+
+***** Simulation started at Wed Mar 25 09:44:58 2026
+      Running on host: "DESKTOP-O13VQ4H"
+      In Directory: "C:\Users\Lugipersonal\OneDrive\Documentos\Matriz de Butler\Matriz_8x8_versao2_wrk\data"
+      Process ID: 19228
+
+
+SP SP1[1] <Matriz_8x8_versao2_lib:Matriz_8x8:schematic>   freq=(60 GHz->90 GHz)
+
+
+Resource usage:
+  Total stopwatch time     =    38.47 seconds.
+

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<parameters>
+    <parameter name="W1" value="0.34043 mm"/>
+    <parameter name="L1" value="0.471381 mm"/>
+    <parameter name="W0" value="0.424635 mm"/>
+    <parameter name="L0" value="0.222819 mm"/>
+    <parameter name="W2" value="0.161248 mm"/>
+    <parameter name="Li" value="1.12529 mm"/>
+</parameters>
