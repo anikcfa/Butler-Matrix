@@ -1,4 +1,4 @@
-<ADSWorkspace Revision="7" Version="100">
+<ADSWorkspace Revision="8" Version="100">
     <Workspace Name="">
         <LibraryDefs Name="lib.defs" />
         <ConfigFile Name="de_sim.cfg" />
@@ -48,5 +48,6 @@
         <Dataset Name="Hybrid_Coupler_V1_optim.ds" />
         <Data_Files Name="Hybrid_Coupler_V1_optim.ds" />
         <Data_Files Name="Hybrid_Coupler_V1_optim_data\logFile.txt" />
+        <Cell Name="Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_optim" />
     </Workspace>
 </ADSWorkspace>
