@@ -1,4 +1,4 @@
-<ADSWorkspace Revision="8" Version="100">
+<ADSWorkspace Revision="12" Version="100">
     <Workspace Name="">
         <LibraryDefs Name="lib.defs" />
         <ConfigFile Name="de_sim.cfg" />
@@ -49,5 +49,31 @@
         <Data_Files Name="Hybrid_Coupler_V1_optim.ds" />
         <Data_Files Name="Hybrid_Coupler_V1_optim_data\logFile.txt" />
         <Cell Name="Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_optim" />
+        <Data_Display Name="Hybrid_Coupler_V1_Case_4.1.dds" />
+        <Data_Display Name="Hybrid_Coupler_V1_Case_4.1_optim.dds" />
+        <Data_Display Name="Hybrid_Coupler_V1_Case_4.1_tune.dds" />
+        <Dataset Name="Hybrid_Coupler_V1_Case_4.1.ds" />
+        <Dataset Name="Hybrid_Coupler_V1_Case_4.1_optim.ds" />
+        <Dataset Name="Hybrid_Coupler_V1_Case_4.1_tune.ds" />
+        <Data_Files Name="Hybrid_Coupler_V1_Case_4.1.ds" />
+        <Data_Files Name="Hybrid_Coupler_V1_Case_4.1_data\logFile.txt" />
+        <Data_Files Name="Hybrid_Coupler_V1_Case_4.1_optim.ds" />
+        <Data_Files Name="Hybrid_Coupler_V1_Case_4.1_optim_data\logFile.txt" />
+        <Data_Files Name="Hybrid_Coupler_V1_Case_4.1_tune.ds" />
+        <Data_Files Name="Hybrid_Coupler_V1_Case_4.1_tune_data\logFile.txt" />
+        <Cell Name="Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_Case_4.1" />
+        <Cell Name="Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_Case_4.1_optim" />
+        <Cell Name="Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_Case_4.1_tune" />
+        <Dataset Name="Hybrid_Coupler_V1_tune_V2.ds" />
+        <Data_Files Name="Hybrid_Coupler_V1_tune_V2.ds" />
+        <Data_Files Name="Hybrid_Coupler_V1_tune_V2_data\logFile.txt" />
+        <Cell Name="Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_tune_optim" />
+        <Dataset Name="Hybrid_Coupler_V1_tune_optim.ds" />
+        <Data_Files Name="Hybrid_Coupler_V1_tune_optim.ds" />
+        <Data_Files Name="Hybrid_Coupler_V1_tune_optim_data\logFile.txt" />
+        <Data_Display Name="Hybrid_Coupler_V1_tune_optim.dds" />
+        <Dataset Name="Hybrid_Coupler_V1_tune_optim_2.ds" />
+        <Data_Files Name="Hybrid_Coupler_V1_tune_optim_2.ds" />
+        <Data_Files Name="Hybrid_Coupler_V1_tune_optim_2_data\logFile.txt" />
     </Workspace>
 </ADSWorkspace>

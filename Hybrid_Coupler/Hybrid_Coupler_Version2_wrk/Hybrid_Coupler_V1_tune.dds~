@@ -10,7 +10,7 @@ ddoId = get_new(ddsId, "Object");
 // DataDisplay Object:
 	set(ddoId, "Path", dds_get_exec_path(what_file(0)));
 	set(ddoId, "Name", dds_get_exec_file(what_file(0)));
-	set(ddoId, "FileModifiedDateAndTime", "2026-04-28T18:40:09Z");
+	set(ddoId, "FileModifiedDateAndTime", "2026-04-29T15:03:37Z");
 	set(ddoId, "FileCreatedDateAndTime", "2026-04-24T19:42:33Z");
 	dssId = get(ddoId, "DatasetServer");
 // Default Dataset
@@ -1159,7 +1159,7 @@ markerID = get_new(goId0, "LineMarkerNew", "m3", "7.837600e+10", 0, "2813", "", 
 ddWinId = get_new(ddsId, "Window", 677, 51, 1092, 614);
 	set(ddWinId, "Object", ddoId);
 	set(ddWinId, "CurrentPage", 1433593434);
-	set(ddWinId, "PageViewRect_1433593434", list(3486, 3745, 15657, -2210));
+	set(ddWinId, "PageViewRect_1433593434", list(394, 4603, 12568, -1354));
 	set(ddWinId, "Frame", list(677, 51, 1092, 614));
 	set(ddWinId, "Maximized", TRUE);
 	set(ddWinId, "ForegroundColor", 0);
