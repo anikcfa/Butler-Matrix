@@ -1,0 +1,134 @@
+{
+ "Boundary Poly Data": [],
+ "Children Data": [
+  {
+   "Boundary Poly Data": [],
+   "Children Data": [],
+   "Column Data": [
+    {
+     "Column Number": {
+      "_data_": 1,
+      "_wellknowntype_": "unsignedInt32"
+     },
+     "Column Value": {
+      "_data_": "0",
+      "_wellknowntype_": "string"
+     }
+    },
+    {
+     "Column Number": {
+      "_data_": 2,
+      "_wellknowntype_": "unsignedInt32"
+     },
+     "Column Value": {
+      "_data_": "0",
+      "_wellknowntype_": "string"
+     }
+    }
+   ],
+   "LVS Non UI Data 1": [],
+   "LVS Non UI Data 2": []
+  },
+  {
+   "Boundary Poly Data": [],
+   "Children Data": [],
+   "Column Data": [
+    {
+     "Column Number": {
+      "_data_": 1,
+      "_wellknowntype_": "unsignedInt32"
+     },
+     "Column Value": {
+      "_data_": "0",
+      "_wellknowntype_": "string"
+     }
+    },
+    {
+     "Column Number": {
+      "_data_": 2,
+      "_wellknowntype_": "unsignedInt32"
+     },
+     "Column Value": {
+      "_data_": "0",
+      "_wellknowntype_": "string"
+     }
+    }
+   ],
+   "LVS Non UI Data 1": [],
+   "LVS Non UI Data 2": []
+  }
+ ],
+ "Column Data": [],
+ "Component Mapping": {
+  "_data_": [
+   "Instance names (recommended)"
+  ],
+  "_dataorder_": "rowMajor",
+  "_dimensions_": [
+   1
+  ],
+  "_wellknowntype_": "string"
+ },
+ "Design": [
+  {
+   "Design 1": {
+    "_data_": "Hybrid_Coupler_Version2_lib:Hybrid_Coupler_2.4GHz:schematic",
+    "_wellknowntype_": "string"
+   }
+  },
+  {
+   "Design 2": {
+    "_data_": "Hybrid_Coupler_Version2_lib:Hybrid_Coupler_2.4GHz:layout",
+    "_wellknowntype_": "string"
+   }
+  }
+ ],
+ "LVS Analysis": {
+  "_data_": [
+   "Physical nets (IC, module, RF board)"
+  ],
+  "_dataorder_": "rowMajor",
+  "_dimensions_": [
+   1
+  ],
+  "_wellknowntype_": "string"
+ },
+ "LVS Error Count": {
+  "_data_": 0,
+  "_wellknowntype_": "unsignedInt32"
+ },
+ "LVS Non UI Data 1": [],
+ "LVS Non UI Data 2": [],
+ "LVS Report": {
+  "_data_": [
+   "LVS Report",
+   "Advanced Design System 2026",
+   "Copyright 2004 - 2026 Keysight Technologies 1989-2026",
+   "May 14 2026 11:38:34"
+  ],
+  "_dataorder_": "rowMajor",
+  "_dimensions_": [
+   4
+  ],
+  "_wellknowntype_": "string"
+ },
+ "LVS Rule Location": {
+  "_data_": "Workspace",
+  "_wellknowntype_": "string"
+ },
+ "LVS Warning Count": {
+  "_data_": 0,
+  "_wellknowntype_": "unsignedInt32"
+ },
+ "Settings": {
+  "_data_": [
+   "Check parameter mismatches",
+   "Check net names"
+  ],
+  "_dataorder_": "rowMajor",
+  "_dimensions_": [
+   2
+  ],
+  "_wellknowntype_": "string"
+ }
+}

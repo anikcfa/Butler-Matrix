@@ -1,48 +1,11 @@
-; Top Design: "Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_tune_optim_2:schematic"
+; Top Design: "Hybrid_Coupler_Version2_lib:Hybrid_Coupler_2.4GHz_tune:schematic"
 ; Netlisted using Hierarchy Policy: "Standard"
 
-Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_tune_optim_2:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
-model MSub1 MSUB H=0.13 mm Er=3.07 Mur=1.0 Cond=4.1e7 Hu=3.9e+34 mil T=0.008675 mm TanD=0.0011 Rough=0 mil DielectricLossModel=1 FreqForEpsrTanD=1.0e9 LowFreqForTanD=1.0e3 HighFreqForTanD=1.0e12 RoughnessModel=2 
-MLIN2:TL1  N__11 N__12 Subst="MSub1" W=W2 mm L=L2 mm Wall1=0 mil Mod=1 
-MLIN2:TL2  N__17 N__16 Subst="MSub1" W=W2 mm L=L2 mm Wall1=0 mil Mod=1 
-
-W1=0.285886 opt{ 0.17 to 0.51 }
-L1=0.2 opt{ 0.0667 to 0.2 }
-W2=0.143991 opt{ 0.048 to 0.144 }
-L2=0.719543 opt{ 0.38 to 1.14 }
-W3=0.352 opt{ 0.352 to 1.06 }
-L3=0.311161 opt{ 0.182 to 0.545 }
-Z0=50 Ohm
-MLIN2:TL6  N__10 N__22 Subst="MSub1" W=W1 mm L=L1 mm Wall1=0 mil Mod=1 
-MLIN2:TL3  N__20 N__25 Subst="MSub1" W=W3 mm L=L3 mm Wall1=0 mil Mod=1 
-MLIN2:TL4  N__14 N__15 Subst="MSub1" W=W3 mm L=L3 mm Wall1=0 mil Mod=1 
-MLIN2:TL5  N__23 N__8 Subst="MSub1" W=W1 mm L=L1 mm Wall1=0 mil Mod=1 
-MLIN2:TL7  N__24 N__13 Subst="MSub1" W=W1 mm L=L1 mm Wall1=0 mil Mod=1 
-MLIN2:TL8  N__9 N__21 Subst="MSub1" W=W1 mm L=L1 mm Wall1=0 mil Mod=1 
-OptimGoal:OptimGoal5 Expr="phase(S(2,1)/S(4,1))" SimInstanceName="SP1" Weight=1 \
-IndepVar[1]="freq" \
-SpecLimitLine[1]="OptimGoal5_limit1" 
-SpecLimitLine:"OptimGoal5_limit1" Type="EqualTo" Min=90 Max=90 Weight=1 \
-IndepVar[1]="freq" IndepMin[1]=78 GHz IndepMax[1]=79 GHz 
-OptimGoal:OptimGoal4 Expr="dB(S(4,1))" SimInstanceName="SP1" Weight=1 \
-IndepVar[1]="freq" \
-SpecLimitLine[1]="OptimGoal4_limit1" 
-SpecLimitLine:"OptimGoal4_limit1" Type="Inside" Min=-3.9 Max=-3 Weight=1 \
-IndepVar[1]="freq" IndepMin[1]=78 GHz IndepMax[1]=79 GHz 
-OptimGoal:OptimGoal3 Expr="dB(S(2,1))" SimInstanceName="SP1" Weight=1 \
-IndepVar[1]="freq" \
-SpecLimitLine[1]="OptimGoal3_limit1" 
-SpecLimitLine:"OptimGoal3_limit1" Type="Inside" Min=-3.9 Max=-3 Weight=1 \
-IndepVar[1]="freq" IndepMin[1]=78 GHz IndepMax[1]=79 GHz 
-OptimGoal:OptimGoal2 Expr="dB(S(3,1))" SimInstanceName="SP1" Weight=1 \
-IndepVar[1]="freq" \
-SpecLimitLine[1]="OptimGoal2_limit1" 
-SpecLimitLine:"OptimGoal2_limit1" Type="LessThan" Max=-23 Weight=1 \
-IndepVar[1]="freq" IndepMin[1]=78 GHz IndepMax[1]=79 GHz 
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="Hybrid_Coupler_Version2_lib:Hybrid_Coupler_2.4GHz_tune:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
 S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
 SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
 
-SweepPlan: SP1_stim Start=60 GHz Stop=90 GHz Step=0.5 GHz 
+SweepPlan: SP1_stim Start=1.0 GHz Stop=4 GHz Step=1.0 MHz 
 
 OutputPlan:SP1_Output \
       Type="Output" \
@@ -53,36 +16,38 @@ OutputPlan:SP1_Output \
 
 #load "python","LinearCollapse"
 Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
-MTEE_ADS:Tee1  N__11 N__6 N__8 Subst="MSub1" W1=W2 mm W2=W1 mm W3=W1 mm 
-MTEE_ADS:Tee2  N__17 N__4 N__10 Subst="MSub1" W1=W2 mm W2=W1 mm W3=W1 mm 
-MTEE_ADS:Tee3  N__1 N__16 N__9 Subst="MSub1" W1=W1 mm W2=W2 mm W3=W1 mm 
-MTEE_ADS:Tee4  N__12 N__3 N__13 Subst="MSub1" W1=W2 mm W2=W1 mm W3=W1 mm 
+model MSub1 MSUB H=1.6 mm Er=3.97 Mur=1 Cond=1.0E+50 Hu=1e+33 mm T=18 um TanD=0.02 Rough=0 mm DielectricLossModel=1 FreqForEpsrTanD=1.0 GHz LowFreqForTanD=1.0 kHz HighFreqForTanD=1.0 THz RoughnessModel=2 
 
-Optim:"Optim1" OptimType="hpVMO" ErrorForm="L2" SAProgressReport=0 MaxIters=400 P=2 DesiredError=0 StatusLevel=4 FinalAnalysis="SP1" NormalizeGoals=yes SetBestValues=yes SaveSolns=yes SaveGoals=yes SaveOptimVars=no UpdateDataset=yes SaveNominal=no SaveAllIterations=no UseAllOptVars=yes UseAllGoals=yes SaveCurrentEF=no InitialTempControlMode=0 SANumTrialsPerIter=10 NumShootsPerIter=20 SATempControlAlpha=0.8 CoranaSkip=0.0 EnableCockpit=yes NormalizeError=yes SaveAllTrials=no UseAdvTermCriteria=no CostRelativeTol=1.0e-8 LimitOfContSmallImprovement=5 
-
-OptimGoal:OptimGoal1 Expr="dB(S(1,1))" SimInstanceName="SP1" Weight=1 \
-IndepVar[1]="freq" \
-SpecLimitLine[1]="OptimGoal1_limit1" 
-SpecLimitLine:"OptimGoal1_limit1" Type="LessThan" Max=-23 Weight=1 \
-IndepVar[1]="freq" IndepMin[1]=78 GHz IndepMax[1]=79 GHz 
-MTAPER:Taper1  N__20 N__18 Subst="MSub1" W1=W3 mm W2=W1 mm L=25 mil 
-MSOBND:Bend6  N__5 N__26 Subst="MSub1" W=W1 mm 
-MSOBND:Bend7  N__2 N__19 Subst="MSub1" W=W1 mm 
-MSOBND:Bend4  N__30 N__0 Subst="MSub1" W=W1 mm 
-MLIN2:TL9  N__7 N__6 Subst="MSub1" W=W1 mm L=L1 mm Wall1=0 mil Mod=1 
-MLIN2:TL10  N__5 N__4 Subst="MSub1" W=W1 mm L=L1 mm Wall1=0 mil Mod=1 
-MLIN2:TL11  N__3 N__2 Subst="MSub1" W=W1 mm L=L1 mm Wall1=0 mil Mod=1 
-MLIN2:TL12  N__1 N__0 Subst="MSub1" W=W1 mm L=L1 mm Wall1=0 mil Mod=1 
-MSOBND:Bend5  N__18 N__7 Subst="MSub1" W=W1 mm 
-Port:TermG1  N__23 0 Num=1 Z=Z0 Noise=yes 
-Port:TermG2  N__22 0 Num=2 Z=Z0 Noise=yes 
-Port:TermG3  N__24 0 Num=3 Z=Z0 Noise=yes 
-Port:TermG4  N__21 0 Num=4 Z=Z0 Noise=yes 
-MTAPER:Taper2  N__25 N__26 Subst="MSub1" W1=W3 mm W2=W1 mm L=25 mil 
-MTAPER:Taper3  N__14 N__19 Subst="MSub1" W1=W3 mm W2=W1 mm L=25 mil 
-MTAPER:Taper4  N__15 N__30 Subst="MSub1" W1=W3 mm W2=W1 mm L=25 mil 
-OptimGoal:OptimGoal6 Expr="abs(dB(S(1,1))-dB(S(3,1)))" SimInstanceName="SP1" Weight=1 \
-IndepVar[1]="freq" \
-SpecLimitLine[1]="OptimGoal6_limit1" 
-SpecLimitLine:"OptimGoal6_limit1" Type="EqualTo" Min=1 Max=1 Weight=1 \
-IndepVar[1]="freq" IndepMin[1]=78 GHz IndepMax[1]=79 GHz 
+Z0=50 Ohm
+wqw=5.607280
+lqw=16.208 tune{ 8.71 to 26.1 by 0.01 }
+lqw_ref=17.418000
+w0=3.306430
+l0=3.968940
+l_up=0.2032
+l_down=lqw-w0
+l_mid=lqw-wqw-(2*l_up)
+Port:TermG1  N__0 0 Num=1 Z=Z0 Noise=yes 
+Port:TermG2  N__1 0 Num=2 Z=50 Ohm Noise=yes 
+Port:TermG3  N__2 0 Num=3 Z=Z0 Noise=yes 
+Port:TermG4  N__3 0 Num=4 Z=Z0 Noise=yes 
+MBEND2:Bend1  N__5 N__4 Subst="MSub1" W=wqw mm 
+MBEND2:Bend4  N__6 N__7 Subst="MSub1" W=wqw mm 
+MBEND2:Bend2  N__10 N__11 Subst="MSub1" W=wqw mm 
+MBEND2:Bend3  N__8 N__9 Subst="MSub1" W=wqw mm 
+MTEE_ADS:Tee5  N__13 N__12 N__14 Subst="MSub1" W1=wqw mm W2=w0 mm W3=w0 mm 
+MTEE_ADS:Tee2  N__16 N__15 N__17 Subst="MSub1" W1=w0 mm W2=wqw mm W3=w0 mm 
+MTEE_ADS:Tee3  N__19 N__18 N__20 Subst="MSub1" W1=wqw mm W2=w0 mm W3=w0 mm 
+MTEE_ADS:Tee4  N__22 N__21 N__23 Subst="MSub1" W1=w0 mm W2=wqw mm W3=w0 mm 
+MLIN2:TL1  N__0 N__14 Subst="MSub1" W=w0 mm L=l0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL2  N__4 N__13 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL3  N__11 N__5 Subst="MSub1" W=wqw mm L=l_mid mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL4  N__21 N__10 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL5  N__23 N__1 Subst="MSub1" W=w0 mm L=0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL6  N__22 N__18 Subst="MSub1" W=w0 mm L=l_down mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL7  N__19 N__9 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL8  N__8 N__7 Subst="MSub1" W=wqw mm L=l_mid mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL9  N__6 N__15 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL10  N__16 N__12 Subst="MSub1" W=w0 mm L=l_down mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL11  N__2 N__17 Subst="MSub1" W=w0 mm L=l0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL12  N__20 N__3 Subst="MSub1" W=w0 mm L=0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 

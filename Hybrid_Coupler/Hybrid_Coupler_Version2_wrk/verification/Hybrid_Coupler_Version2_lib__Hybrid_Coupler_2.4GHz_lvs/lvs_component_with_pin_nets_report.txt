@@ -1,0 +1,381 @@
+LVS Report
+Advanced Design System 2026
+Copyright 2004 - 2026 Keysight Technologies 1989-2026
+mai 14 2026 11:38:34
+
+Design
+  Schematic:                         Hybrid_Coupler_Version2_lib:Hybrid_Coupler_2.4GHz:schematic
+  Layout:                            Hybrid_Coupler_Version2_lib:Hybrid_Coupler_2.4GHz:layout
+
+LVS Analysis
+  LVS Analysis:                      Components with Pin Nets
+  Hierarchy Check:                   All levels - similar hierarchy
+  Elapsed time                       0.620 (seconds)
+
+Component Mapping
+  Component mapping                  Instance names (recommended)
+
+Settings
+  Check Parameters Mismatch:         On
+  Use instance name mapping:         On
+  Use parameter value mapping:       Off
+
+Summary:
+  Components not in schematic:       0
+  Components not in layout:          0
+  Nodal Mismatches:                  56
+  Nodal Mismatches:                  56*
+  Parameter Mismatches:              0*
+  Component Count Schematic:         20
+  Component Count Layout:            20
+  Wires/Flight-lines in layout:      20
+  Physical/Nodal mismatches:         0
+
+Errors                              56                  
+  Components not in schematic       0
+  Components not in layout          0
+  Nodal Mismatches                  56*                 
+    Mismatched Nets                 56                  
+      In schematic, N__0 has 2 pins                                   
+        In schematic, TL1.2                                           
+        In schematic, Tee4.1                                          
+      In schematic, N__10 has 2 pins                                  
+        In schematic, TL6.1                                           
+        In schematic, Tee2.3                                          
+      In schematic, N__11 has 2 pins                                  
+        In schematic, TL8.1                                           
+        In schematic, Tee3.3                                          
+      In schematic, N__13 has 2 pins                                  
+        In schematic, TL7.2                                           
+        In schematic, Tee4.3                                          
+      In schematic, N__16 has 2 pins                                  
+        In schematic, TL2.1                                           
+        In schematic, Tee2.1                                          
+      In schematic, N__19 has 2 pins                                  
+        In schematic, TL2.2                                           
+        In schematic, Tee3.2                                          
+      In schematic, N__2 has 2 pins                                   
+        In schematic, TL9.2                                           
+        In schematic, Tee1.2                                          
+      In schematic, N__20 has 2 pins                                  
+        In schematic, TL10.2                                          
+        In schematic, Tee2.2                                          
+      In schematic, N__21 has 2 pins                                  
+        In schematic, TL12.1                                          
+        In schematic, Tee3.1                                          
+      In schematic, N__24 has 2 pins                                  
+        In schematic, Bend8.2                                         
+        In schematic, TL9.1                                           
+      In schematic, N__25 has 2 pins                                  
+        In schematic, Bend8.1                                         
+        In schematic, TL3.1                                           
+      In schematic, N__26 has 2 pins                                  
+        In schematic, Bend9.2                                         
+        In schematic, TL4.1                                           
+      In schematic, N__27 has 2 pins                                  
+        In schematic, Bend9.1                                         
+        In schematic, TL11.2                                          
+      In schematic, N__28 has 2 pins                                  
+        In schematic, Bend10.2                                        
+        In schematic, TL12.2                                          
+      In schematic, N__29 has 2 pins                                  
+        In schematic, Bend10.1                                        
+        In schematic, TL4.2                                           
+      In schematic, N__3 has 2 pins                                   
+        In schematic, TL11.1                                          
+        In schematic, Tee4.2                                          
+      In schematic, N__30 has 2 pins                                  
+        In schematic, Bend11.2                                        
+        In schematic, TL3.2                                           
+      In schematic, N__31 has 2 pins                                  
+        In schematic, Bend11.1                                        
+        In schematic, TL10.1                                          
+      In schematic, N__6 has 2 pins                                   
+        In schematic, TL1.1                                           
+        In schematic, Tee1.1                                          
+      In schematic, N__8 has 2 pins                                   
+        In schematic, TL5.2                                           
+        In schematic, Tee1.3                                          
+      In layout,N__0_1 has 1 pin                                  
+        In layout,TL1.2                                           
+      In layout,N__0_2 has 1 pin                                  
+        In layout,Tee4.1                                          
+      In layout,N__10_2 has 1 pin                                 
+        In layout,Tee2.3                                          
+      In layout,N__11_2 has 1 pin                                 
+        In layout,Tee3.3                                          
+      In layout,N__13_2 has 1 pin                                 
+        In layout,Tee4.3                                          
+      In layout,N__16_1 has 1 pin                                 
+        In layout,TL2.1                                           
+      In layout,N__16_2 has 1 pin                                 
+        In layout,Tee2.1                                          
+      In layout,N__19_1 has 1 pin                                 
+        In layout,TL2.2                                           
+      In layout,N__19_2 has 1 pin                                 
+        In layout,Tee3.2                                          
+      In layout,N__20_1 has 1 pin                                 
+        In layout,Tee2.2                                          
+      In layout,N__20_2 has 1 pin                                 
+        In layout,TL10.2                                          
+      In layout,N__21_1 has 1 pin                                 
+        In layout,TL12.1                                          
+      In layout,N__21_2 has 1 pin                                 
+        In layout,Tee3.1                                          
+      In layout,N__24_1 has 1 pin                                 
+        In layout,Bend8.2                                         
+      In layout,N__24_2 has 1 pin                                 
+        In layout,TL9.1                                           
+      In layout,N__25_1 has 1 pin                                 
+        In layout,TL3.1                                           
+      In layout,N__25_2 has 1 pin                                 
+        In layout,Bend8.1                                         
+      In layout,N__26_1 has 1 pin                                 
+        In layout,Bend9.2                                         
+      In layout,N__26_2 has 1 pin                                 
+        In layout,TL4.1                                           
+      In layout,N__27_1 has 1 pin                                 
+        In layout,TL11.2                                          
+      In layout,N__27_2 has 1 pin                                 
+        In layout,Bend9.1                                         
+      In layout,N__28_1 has 1 pin                                 
+        In layout,Bend10.2                                        
+      In layout,N__28_2 has 1 pin                                 
+        In layout,TL12.2                                          
+      In layout,N__29_1 has 1 pin                                 
+        In layout,TL4.2                                           
+      In layout,N__29_2 has 1 pin                                 
+        In layout,Bend10.1                                        
+      In layout,N__2_1 has 1 pin                                  
+        In layout,TL9.2                                           
+      In layout,N__2_2 has 1 pin                                  
+        In layout,Tee1.2                                          
+      In layout,N__30_1 has 1 pin                                 
+        In layout,Bend11.2                                        
+      In layout,N__30_2 has 1 pin                                 
+        In layout,TL3.2                                           
+      In layout,N__31_1 has 1 pin                                 
+        In layout,TL10.1                                          
+      In layout,N__31_2 has 1 pin                                 
+        In layout,Bend11.1                                        
+      In layout,N__3_1 has 1 pin                                  
+        In layout,Tee4.2                                          
+      In layout,N__3_2 has 1 pin                                  
+        In layout,TL11.1                                          
+      In layout,N__6_1 has 1 pin                                  
+        In layout,Tee1.1                                          
+      In layout,N__6_2 has 1 pin                                  
+        In layout,TL1.1                                           
+      In layout,N__8_2 has 1 pin                                  
+        In layout,Tee1.3                                          
+  Parameter Mismatches              0*
+
+                           Schematic     Layout
+Component Count            20            20
+  ads_tlines:MLIN          12            12
+  ads_tlines:MSABND_MDS    4             4
+  ads_tlines:MTEE_ADS      4             4
+
+Component Mappings         20            20
+  ads_tlines:MLIN          TL10          TL10
+  ads_tlines:MLIN          TL11          TL11
+  ads_tlines:MLIN          TL12          TL12
+  ads_tlines:MLIN          TL1           TL1
+  ads_tlines:MLIN          TL2           TL2
+  ads_tlines:MLIN          TL3           TL3
+  ads_tlines:MLIN          TL4           TL4
+  ads_tlines:MLIN          TL5           TL5
+  ads_tlines:MLIN          TL6           TL6
+  ads_tlines:MLIN          TL7           TL7
+  ads_tlines:MLIN          TL8           TL8
+  ads_tlines:MLIN          TL9           TL9
+  ads_tlines:MSABND_MDS    Bend10        Bend10
+  ads_tlines:MSABND_MDS    Bend11        Bend11
+  ads_tlines:MSABND_MDS    Bend8         Bend8
+  ads_tlines:MSABND_MDS    Bend9         Bend9
+  ads_tlines:MTEE_ADS      Tee1          Tee1
+  ads_tlines:MTEE_ADS      Tee2          Tee2
+  ads_tlines:MTEE_ADS      Tee3          Tee3
+  ads_tlines:MTEE_ADS      Tee4          Tee4
+
+Net Mappings               24            44
+  Net                      -             N__0_1
+    ads_tlines:MLIN                      TL1.2
+  Net                      -             N__0_2
+    ads_tlines:MTEE_ADS                  Tee4.1
+  Net                      -             N__10_1
+    ads_tlines:MLIN                      TL6.1
+  Net                      -             N__10_2
+    ads_tlines:MTEE_ADS                  Tee2.3
+  Net                      -             N__11_1
+    ads_tlines:MLIN                      TL8.1
+  Net                      -             N__11_2
+    ads_tlines:MTEE_ADS                  Tee3.3
+  Net                      -             N__12
+    ads_tlines:MLIN                      TL8.2
+  Net                      -             N__13_1
+    ads_tlines:MLIN                      TL7.2
+  Net                      -             N__13_2
+    ads_tlines:MTEE_ADS                  Tee4.3
+  Net                      -             N__15
+    ads_tlines:MLIN                      TL6.2
+  Net                      -             N__16_1
+    ads_tlines:MLIN                      TL2.1
+  Net                      -             N__16_2
+    ads_tlines:MTEE_ADS                  Tee2.1
+  Net                      -             N__19_1
+    ads_tlines:MLIN                      TL2.2
+  Net                      -             N__19_2
+    ads_tlines:MTEE_ADS                  Tee3.2
+  Net                      -             N__20_1
+    ads_tlines:MTEE_ADS                  Tee2.2
+  Net                      -             N__20_2
+    ads_tlines:MLIN                      TL10.2
+  Net                      -             N__21_1
+    ads_tlines:MLIN                      TL12.1
+  Net                      -             N__21_2
+    ads_tlines:MTEE_ADS                  Tee3.1
+  Net                      -             N__24_1
+    ads_tlines:MSABND_MDS                Bend8.2
+  Net                      -             N__24_2
+    ads_tlines:MLIN                      TL9.1
+  Net                      -             N__25_1
+    ads_tlines:MLIN                      TL3.1
+  Net                      -             N__25_2
+    ads_tlines:MSABND_MDS                Bend8.1
+  Net                      -             N__26_1
+    ads_tlines:MSABND_MDS                Bend9.2
+  Net                      -             N__26_2
+    ads_tlines:MLIN                      TL4.1
+  Net                      -             N__27_1
+    ads_tlines:MLIN                      TL11.2
+  Net                      -             N__27_2
+    ads_tlines:MSABND_MDS                Bend9.1
+  Net                      -             N__28_1
+    ads_tlines:MSABND_MDS                Bend10.2
+  Net                      -             N__28_2
+    ads_tlines:MLIN                      TL12.2
+  Net                      -             N__29_1
+    ads_tlines:MLIN                      TL4.2
+  Net                      -             N__29_2
+    ads_tlines:MSABND_MDS                Bend10.1
+  Net                      -             N__2_1
+    ads_tlines:MLIN                      TL9.2
+  Net                      -             N__2_2
+    ads_tlines:MTEE_ADS                  Tee1.2
+  Net                      -             N__30_1
+    ads_tlines:MSABND_MDS                Bend11.2
+  Net                      -             N__30_2
+    ads_tlines:MLIN                      TL3.2
+  Net                      -             N__31_1
+    ads_tlines:MLIN                      TL10.1
+  Net                      -             N__31_2
+    ads_tlines:MSABND_MDS                Bend11.1
+  Net                      -             N__3_1
+    ads_tlines:MTEE_ADS                  Tee4.2
+  Net                      -             N__3_2
+    ads_tlines:MLIN                      TL11.1
+  Net                      -             N__5
+    ads_tlines:MLIN                      TL7.1
+  Net                      -             N__6_1
+    ads_tlines:MTEE_ADS                  Tee1.1
+  Net                      -             N__6_2
+    ads_tlines:MLIN                      TL1.1
+  Net                      -             N__8_1
+    ads_tlines:MLIN                      TL5.2
+  Net                      -             N__8_2
+    ads_tlines:MTEE_ADS                  Tee1.3
+  Net                      -             N__9
+    ads_tlines:MLIN                      TL5.1
+  Net                      N__0          -
+    ads_tlines:MLIN        TL1.2         
+    ads_tlines:MTEE_ADS    Tee4.1        
+  Net                      N__10         -
+    ads_tlines:MLIN        TL6.1         
+    ads_tlines:MTEE_ADS    Tee2.3        
+  Net                      N__11         -
+    ads_tlines:MLIN        TL8.1         
+    ads_tlines:MTEE_ADS    Tee3.3        
+  Net                      N__12         -
+    ads_tlines:MLIN        TL8.2         
+  Net                      N__13         -
+    ads_tlines:MLIN        TL7.2         
+    ads_tlines:MTEE_ADS    Tee4.3        
+  Net                      N__15         -
+    ads_tlines:MLIN        TL6.2         
+  Net                      N__16         -
+    ads_tlines:MLIN        TL2.1         
+    ads_tlines:MTEE_ADS    Tee2.1        
+  Net                      N__19         -
+    ads_tlines:MLIN        TL2.2         
+    ads_tlines:MTEE_ADS    Tee3.2        
+  Net                      N__20         -
+    ads_tlines:MLIN        TL10.2        
+    ads_tlines:MTEE_ADS    Tee2.2        
+  Net                      N__21         -
+    ads_tlines:MLIN        TL12.1        
+    ads_tlines:MTEE_ADS    Tee3.1        
+  Net                      N__24         -
+    ads_tlines:MLIN        TL9.1         
+    ads_tlines:MSABND_MDS  Bend8.2       
+  Net                      N__25         -
+    ads_tlines:MLIN        TL3.1         
+    ads_tlines:MSABND_MDS  Bend8.1       
+  Net                      N__26         -
+    ads_tlines:MLIN        TL4.1         
+    ads_tlines:MSABND_MDS  Bend9.2       
+  Net                      N__27         -
+    ads_tlines:MLIN        TL11.2        
+    ads_tlines:MSABND_MDS  Bend9.1       
+  Net                      N__28         -
+    ads_tlines:MLIN        TL12.2        
+    ads_tlines:MSABND_MDS  Bend10.2      
+  Net                      N__29         -
+    ads_tlines:MLIN        TL4.2         
+    ads_tlines:MSABND_MDS  Bend10.1      
+  Net                      N__2          -
+    ads_tlines:MLIN        TL9.2         
+    ads_tlines:MTEE_ADS    Tee1.2        
+  Net                      N__30         -
+    ads_tlines:MLIN        TL3.2         
+    ads_tlines:MSABND_MDS  Bend11.2      
+  Net                      N__31         -
+    ads_tlines:MLIN        TL10.1        
+    ads_tlines:MSABND_MDS  Bend11.1      
+  Net                      N__3          -
+    ads_tlines:MLIN        TL11.1        
+    ads_tlines:MTEE_ADS    Tee4.2        
+  Net                      N__5          -
+    ads_tlines:MLIN        TL7.1         
+  Net                      N__6          -
+    ads_tlines:MLIN        TL1.1         
+    ads_tlines:MTEE_ADS    Tee1.1        
+  Net                      N__8          -
+    ads_tlines:MLIN        TL5.2         
+    ads_tlines:MTEE_ADS    Tee1.3        
+  Net                      N__9          -
+    ads_tlines:MLIN        TL5.1         
+
+Warnings                                   20      
+  Wires/Flight-lines in layout             20      
+    (-110.38 -110.38) (-110.38 -110.38)            
+    (-110.38 926.302) (-110.38 926.302)            
+    (-445.194 -110.38) (-445.194 -110.38)          
+    (-445.194 926.302) (-445.194 926.302)          
+    (-555.574 0) (-555.574 0)                      
+    (-555.574 0) (-555.574 0)                      
+    (-555.574 130.174) (-555.574 130.174)          
+    (-555.574 685.748) (-555.574 685.748)          
+    (-555.574 815.922) (-555.574 815.922)          
+    (-555.574 815.922) (-555.574 815.922)          
+    (-665.953 65.0872) (-665.953 65.0872)          
+    (-665.953 750.835) (-665.953 750.835)          
+    (0 0) (0 0)                                    
+    (0 0) (0 0)                                    
+    (0 130.174) (0 130.174)                        
+    (0 685.748) (0 685.748)                        
+    (0 815.922) (0 815.922)                        
+    (0 815.922) (0 815.922)                        
+    (110.38 65.0872) (110.38 65.0872)              
+    (110.38 750.835) (110.38 750.835)              
+

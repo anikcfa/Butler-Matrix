@@ -2,15 +2,31 @@
 hpeesofsim (*) 630.shp Jul  1 2025, MINT version 5
     (64-bit windows built: Tue Jul 01, 2025 18:06:08 -0700)
 
-***** Simulation started at Thu Apr 30 10:46:26 2026
+***** Simulation started at Thu May  7 17:51:23 2026
       Running on host: "DESKTOP-DDUT25J"
-      In Directory: "D:\Matriz de Butler\Hybrid_Coupler\Hybrid_Coupler_Version2_wrk\data"
-      Process ID: 11696
+      In Directory: "C:\Users\henri\Documents\Matriz de Butler\Hybrid_Coupler\Hybrid_Coupler_Version2_wrk\data"
+      Process ID: 13456
 
 
 SP SP1[1] <Hybrid_Coupler_Version2_lib:Hybrid_Coupler_V1_tune:schematic>   freq=(60 GHz->90 GHz)
+Warning detected by hpeesofsim during SP analysis `SP1'.
+    Parameter(s) outside valid range in MSOBND instance `Bend5':
+      W > 2.75*H.
+
+Warning detected by hpeesofsim during SP analysis `SP1'.
+    Parameter(s) outside valid range in MSOBND instance `Bend4':
+      W > 2.75*H.
+
+Warning detected by hpeesofsim during SP analysis `SP1'.
+    Parameter(s) outside valid range in MSOBND instance `Bend7':
+      W > 2.75*H.
+
+Warning detected by hpeesofsim during SP analysis `SP1'.
+    Parameter(s) outside valid range in MSOBND instance `Bend6':
+      W > 2.75*H.
+
 
 
 Resource usage:
-  Total stopwatch time     =     1.21 seconds.
+  Total stopwatch time     =     1.17 seconds.
 

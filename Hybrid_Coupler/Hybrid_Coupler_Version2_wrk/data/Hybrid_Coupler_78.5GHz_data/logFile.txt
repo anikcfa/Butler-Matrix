@@ -1,0 +1,16 @@
+
+hpeesofsim (*) 630.shp Jul  1 2025, MINT version 5
+    (64-bit windows built: Tue Jul 01, 2025 18:06:08 -0700)
+
+***** Simulation started at Thu May 14 23:14:18 2026
+      Running on host: "DESKTOP-DDUT25J"
+      In Directory: "C:\Users\henri\Documents\Matriz de Butler\Hybrid_Coupler\Hybrid_Coupler_Version2_wrk\data"
+      Process ID: 5252
+
+
+SP SP1[1] <Hybrid_Coupler_Version2_lib:Hybrid_Coupler_78.5GHz:schematic>   freq=(60 GHz->90 GHz)
+
+
+Resource usage:
+  Total stopwatch time     =     1.07 seconds.
+

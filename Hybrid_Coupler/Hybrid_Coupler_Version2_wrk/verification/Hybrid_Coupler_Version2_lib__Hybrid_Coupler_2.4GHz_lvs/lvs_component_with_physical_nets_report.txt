@@ -1,0 +1,47 @@
+LVS Report
+Advanced Design System 2026
+Copyright 2004 - 2026 Keysight Technologies 1989-2026
+mai 14 2026 11:38:34
+
+Design
+  Schematic:                         Hybrid_Coupler_Version2_lib:Hybrid_Coupler_2.4GHz:schematic
+  Layout:                            Hybrid_Coupler_Version2_lib:Hybrid_Coupler_2.4GHz:layout
+
+LVS Analysis
+  LVS Analysis:                      Components with physical nets (single technology)
+  Elapsed time                       0.579 (seconds)
+
+Component Mapping
+  Component mapping                  Instance names (recommended)
+
+Settings
+  Check Parameters Mismatch:         On
+  Use instance name mapping:         On
+  Use parameter value mapping:       Off
+
+Summary:
+  Components not in schematic:       0
+  Components not in layout:          0
+  Nodal Mismatches:                  0
+  Nodal Mismatches:                  0
+  Parameter Mismatches:              0
+  Component Count Schematic:         0
+  Component Count Layout:            0
+  Wires/Flight-lines in layout:      0
+  Physical/Nodal mismatches:         0
+
+Errors                           0
+  Components not in schematic    0
+  Components not in layout       0
+  Nodal Mismatches               0
+  Parameter Mismatches           0
+
+      Schematic Layout
+Component Count 0     0
+
+Component Mappings 0     0
+
+Net Mappings 0     0
+
+Warnings 0
+
