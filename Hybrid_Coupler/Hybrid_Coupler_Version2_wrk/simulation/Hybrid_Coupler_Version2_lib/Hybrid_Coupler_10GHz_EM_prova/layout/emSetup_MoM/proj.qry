@@ -1,0 +1,16 @@
+#Momentum: B.2026.00.252 (*) built: Jun 24 2025 
+#Momentum Date and Time: Sun May 17 16:23:34 2026
+
+Overall database status : 1 (file present and valid)
+
+Frequency range : from 0.007048925904 GHz to 50 GHz.
+
+Requested frequency range : from 1 GHz to 11 GHz.
+
+Individual status fields : (0 = FALSE, 1 = TRUE)
+ File exists             : 1
+ Substrates match        : 1
+ Frequency-range matches : 1
+
+Corresponding potentialpath : C:\Program Files\Keysight\ADS2026\Momentum\2026.00/
+Corresponding potentialname : C:\Program Files\Keysight\ADS2026\Momentum\2026.00\\substrates\0014.sdb

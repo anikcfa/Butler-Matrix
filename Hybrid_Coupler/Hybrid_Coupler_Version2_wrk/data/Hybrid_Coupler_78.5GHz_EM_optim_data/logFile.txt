@@ -1,0 +1,20 @@
+
+hpeesofsim (*) 630.shp Jul  1 2025, MINT version 5
+    (64-bit windows built: Tue Jul 01, 2025 18:06:08 -0700)
+
+***** Simulation started at Thu May 21 18:03:35 2026
+      Running on host: "DESKTOP-DDUT25J"
+      In Directory: "C:\Users\henri\Documents\Matriz de Butler\Hybrid_Coupler\Hybrid_Coupler_Version2_wrk\data"
+      Process ID: 15196
+
+Error detected by hpeesofsim during controller analysis `Sweep1'.
+    `w1' does not exist.
+
+
+-------------------------------------------------------------------------------
+Simulation finished with errors.
+-------------------------------------------------------------------------------
+
+Resource usage:
+  Total stopwatch time     =     2.10 seconds.
+

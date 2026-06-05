@@ -1,0 +1,16 @@
+#Momentum: B.2026.00.252 (*) built: Jun 24 2025 
+#Momentum Date and Time: Thu Jun  4 10:18:36 2026
+
+Overall database status : 1 (file present and valid)
+
+Frequency range : from 0.05360114634 GHz to 81 GHz.
+
+Requested frequency range : from 70 GHz to 81 GHz.
+
+Individual status fields : (0 = FALSE, 1 = TRUE)
+ File exists             : 1
+ Substrates match        : 1
+ Frequency-range matches : 1
+
+Corresponding potentialpath : C:\Users\henri/
+Corresponding potentialname : C:\Users\henri\\substrates\0002.sdb

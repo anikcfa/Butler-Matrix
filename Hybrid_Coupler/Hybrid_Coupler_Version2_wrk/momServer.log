@@ -1,0 +1,19 @@
+Momentum Server logfile: momServer.log
+
+EM Model generation from "Hybrid_Coupler_Version2_lib:Hybrid_Coupler_78.5GHz_EM_Cosimulation_emCosim:emModel"
+  parameterNames = list("Substrate","MeshDensity")
+  parameterValues = list("definedInState","20")
+  topLevel design name = "Hybrid_Coupler_Version2_lib:Hybrid_Coupler_78.5GHz_EM_optim_2:schematic"
+  instance name = "X1.__emcosimModel.em_data"
+  processID = "59230@127.0.0.1:hpeesofsim:_unique58654_17"
+  visible = TRUE
+Connected to external process by processID
+..handle = 17
+..pid = 59230@127.0.0.1:hpeesofsim:_unique58654_17
+..name = hpeesofsim
+..disable simulation log popup
+..simulation M260521223708 started
+..simulation M260521223708 ended
+EM simulation finished successfully
+..adding new data to EM model view: Success Added simulation data.
+..sending DONE to parent

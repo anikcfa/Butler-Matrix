@@ -1,0 +1,222 @@
+\documentclass[12pt,a4paper]{article}
+
+% --- Pacotes Básicos ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[portuguese]{babel} % Altere para 'brazil' se preferir a norma brasileira
+\usepackage{geometry}
+\geometry{a4paper, left=30mm, right=20mm, top=30mm, bottom=20mm}
+
+% --- Pacotes Gráficos e Matemáticos ---
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs} % Para tabelas limpas e profissionais
+\usepackage{xcolor}
+
+% --- Configuração de Links e Hipertexto ---
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    citecolor=green!60!black
+}
+
+% --- Configuração de Código-Fonte (Listings) ---
+\usepackage{listings}
+\lstset{
+    backgroundcolor=\color{gray!5},
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    keywordstyle=\color{blue!80!black},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{orange},
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    frame=single,
+    tabsize=2,
+    showstringspaces=false
+}
+
+% --- Definições de Título (Metadados) ---
+\title{\textbf{Relatório de atividades}}
+\author{Henrique Mendes da Silva Rodrigues}
+\date{\today}
+
+\begin{document}
+
+% ==============================================================================
+% CAPA (Layout elegante e limpo)
+% ==============================================================================
+\begin{titlepage}
+    \centering
+    \vspace*{1cm}
+    {\large \textbf{Universidade de Brasília}} \\[0.5cm]
+    
+    {\LARGE \textbf{Relatório de atividades}} \\[0.5cm]
+    {\large Projeto radar} \\[4cm]
+    
+    \begin{flushleft}
+        \large
+        \textbf{Autor:} Henrique Mendes da Silva Rodrigues \\
+        \textbf{Matrícula:} 232037866 \\
+        \textbf{Professor:} Sebastine Roland Marie Joseph Rondineau
+    \end{flushleft}
+    
+    \vfill
+    {\large \today}
+\end{titlepage}
+
+\newpage
+
+% ==============================================================================
+% ÍNDICE
+% ==============================================================================
+%
+%\tableofcontents
+%\newpage
+
+% ==============================================================================
+% CONTEÚDO
+% ==============================================================================
+
+\section{Objetivo}
+Projetar uma matrizes de Butler com as dimensões 2x2, 4x2, 8x8 e 16x16 que funcionem na frequência central de 78.5 GHz.
+
+\section{Matriz de Butler 2x2}
+
+\subsection{Modelo ideal}
+
+Comecei fazendo um modelo ideal para usar como base para os resultados futuros.
+
+Esquemático:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/ideal.png}
+    \caption{esquemático modelo ideal}
+\end{figure}
+
+Simulação:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/simul_ideal.png}
+    \caption{simulação modelo ideal}
+\end{figure}
+
+\newpage
+
+\subsection{Modelo real}
+
+Já no modelo real usando mlin, mtee e bend, usando o substrato ROGERS 3003G2, além de fazer uma parametrização para as dimensões das trilhas, obtive:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/real.png}
+    \caption{esquemático modelo real}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/parametrizacao_simulacao.png}
+    \caption{Parametrização, variáveis e parâmetros simulação}
+\end{figure}
+
+Simulação:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/simul_real.png}
+    \caption{simulação modelo real}
+\end{figure}
+
+Realizando uma otimização, encontrei os seguintes resultados:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/simul_real_tune.png}
+    \caption{simulação modelo real após otimização}
+\end{figure}
+\newpage
+Gerando o layout para o modelo real, encontrei:
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/layout.png}
+    \caption{layout modelo real otimizado}
+\end{figure}
+\newpage
+\section{Matriz de Butler 4x4}
+
+\subsection{Modelo ideal}
+
+Esquemático:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/4x4ideal.png}
+    \caption{esquemático modelo ideal matriz 4x4}
+\end{figure}
+
+Simulação:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/resultadoideal4x4.png}
+    \caption{resultado simulação modelo ideal matriz 4x4}
+\end{figure}
+
+É possível notar que as defasagens da saída respeitam as defasagens encontradas no cálculo teórico.
+
+\section{Matriz de Butler 8x8}
+
+\subsection{Modelo ideal}
+
+Esquemático:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/8x8ideal.png}
+    \caption{esquemático modelo ideal matriz 8x8}
+\end{figure}
+
+\newpage
+
+Simulação:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/resultadoideal8x8.png}
+    \caption{resultado simulação modelo ideal matriz 8x8}
+\end{figure}
+
+É possível notar que as defasagens da saída respeitam as defasagens encontradas no cálculo teórico.
+
+\newpage
+
+\section{Matriz de Butler 16x16}
+
+\subsection{Modelo ideal}
+
+Esquemático:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/16x16ideal.png}
+    \caption{esquemático modelo ideal matriz 16x16}
+\end{figure}
+\newpage
+Simulação:
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Imagens/resultadoideal16x16.png}
+    \caption{resultado simulação modelo ideal matriz 16x16}
+\end{figure}
+
+É possível notar que as defasagens da saída respeitam as defasagens encontradas no cálculo teórico.
+
+\end{document}

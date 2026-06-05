@@ -1,11 +1,11 @@
-; Top Design: "Hybrid_Coupler_Version2_lib:Hybrid_Coupler_2.4GHz_tune:schematic"
+; Top Design: "Hybrid_Coupler_Version2_lib:Hybrid_Coupler_78.5GHz:schematic"
 ; Netlisted using Hierarchy Policy: "Standard"
 
-Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="Hybrid_Coupler_Version2_lib:Hybrid_Coupler_2.4GHz_tune:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="Hybrid_Coupler_Version2_lib:Hybrid_Coupler_78.5GHz:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
 S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
 SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
 
-SweepPlan: SP1_stim Start=1.0 GHz Stop=4 GHz Step=1.0 MHz 
+SweepPlan: SP1_stim Start=60 GHz Stop=90 GHz Step=0.5 GHz 
 
 OutputPlan:SP1_Output \
       Type="Output" \
@@ -16,38 +16,41 @@ OutputPlan:SP1_Output \
 
 #load "python","LinearCollapse"
 Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
-model MSub1 MSUB H=1.6 mm Er=3.97 Mur=1 Cond=1.0E+50 Hu=1e+33 mm T=18 um TanD=0.02 Rough=0 mm DielectricLossModel=1 FreqForEpsrTanD=1.0 GHz LowFreqForTanD=1.0 kHz HighFreqForTanD=1.0 THz RoughnessModel=2 
+model MSub1 MSUB H=0.13 mm Er=3.07 Mur=1 Cond=1.0E+50 Hu=1e+33 mm T=0.008675 mm TanD=0.0011 Rough=0 mm DielectricLossModel=1 FreqForEpsrTanD=1.0 GHz LowFreqForTanD=1.0 kHz HighFreqForTanD=1.0 THz RoughnessModel=2 
 
 Z0=50 Ohm
-wqw=5.607280
-lqw=16.208 tune{ 8.71 to 26.1 by 0.01 }
-lqw_ref=17.418000
-w0=3.306430
-l0=3.968940
-l_up=0.2032
-l_down=lqw-w0
-l_mid=lqw-wqw-(2*l_up)
-Port:TermG1  N__0 0 Num=1 Z=Z0 Noise=yes 
-Port:TermG2  N__1 0 Num=2 Z=50 Ohm Noise=yes 
-Port:TermG3  N__2 0 Num=3 Z=Z0 Noise=yes 
-Port:TermG4  N__3 0 Num=4 Z=Z0 Noise=yes 
-MBEND2:Bend1  N__5 N__4 Subst="MSub1" W=wqw mm 
-MBEND2:Bend4  N__6 N__7 Subst="MSub1" W=wqw mm 
-MBEND2:Bend2  N__10 N__11 Subst="MSub1" W=wqw mm 
-MBEND2:Bend3  N__8 N__9 Subst="MSub1" W=wqw mm 
+lambda_50r2=2.343930
+lambda_50=2.402470
+wqw=0.538274
+lqw_50r2=0.585983 tune{ 0.293 to 0.879 by 0.0586 }
+lqw_50=0.600618 tune{ 0.3 to 0.901 by 0.0601 }
+lqw_50r2_ref=0.585983 mm
+w0=0.319942
+l0=0.600618
+l_up=(lqw_50r2-w0-2*wqw)/4
+l_down=lqw_50-w0
+l_mid=2*l_up
+Port:TermG1  N__4 0 Num=1 Z=Z0 Noise=yes 
+Port:TermG2  N__0 0 Num=2 Z=Z0 Noise=yes 
+Port:TermG3  N__1 0 Num=3 Z=Z0 Noise=yes 
+Port:TermG4  N__2 0 Num=4 Z=Z0 Noise=yes 
+MBEND2:Bend1  N__5 N__24 Subst="MSub1" W=wqw mm 
+MBEND2:Bend4  N__27 N__7 Subst="MSub1" W=wqw mm 
+MBEND2:Bend2  N__25 N__11 Subst="MSub1" W=wqw mm 
+MBEND2:Bend3  N__8 N__26 Subst="MSub1" W=wqw mm 
 MTEE_ADS:Tee5  N__13 N__12 N__14 Subst="MSub1" W1=wqw mm W2=w0 mm W3=w0 mm 
 MTEE_ADS:Tee2  N__16 N__15 N__17 Subst="MSub1" W1=w0 mm W2=wqw mm W3=w0 mm 
 MTEE_ADS:Tee3  N__19 N__18 N__20 Subst="MSub1" W1=wqw mm W2=w0 mm W3=w0 mm 
 MTEE_ADS:Tee4  N__22 N__21 N__23 Subst="MSub1" W1=w0 mm W2=wqw mm W3=w0 mm 
-MLIN2:TL1  N__0 N__14 Subst="MSub1" W=w0 mm L=l0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
-MLIN2:TL2  N__4 N__13 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL1  N__4 N__14 Subst="MSub1" W=w0 mm L=l0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL2  N__24 N__13 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
 MLIN2:TL3  N__11 N__5 Subst="MSub1" W=wqw mm L=l_mid mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
-MLIN2:TL4  N__21 N__10 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
-MLIN2:TL5  N__23 N__1 Subst="MSub1" W=w0 mm L=0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL4  N__21 N__25 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL5  N__23 N__0 Subst="MSub1" W=w0 mm L=l0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
 MLIN2:TL6  N__22 N__18 Subst="MSub1" W=w0 mm L=l_down mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
-MLIN2:TL7  N__19 N__9 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL7  N__19 N__26 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
 MLIN2:TL8  N__8 N__7 Subst="MSub1" W=wqw mm L=l_mid mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
-MLIN2:TL9  N__6 N__15 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL9  N__27 N__15 Subst="MSub1" W=wqw mm L=l_up mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
 MLIN2:TL10  N__16 N__12 Subst="MSub1" W=w0 mm L=l_down mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
-MLIN2:TL11  N__2 N__17 Subst="MSub1" W=w0 mm L=l0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
-MLIN2:TL12  N__20 N__3 Subst="MSub1" W=w0 mm L=0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL11  N__1 N__17 Subst="MSub1" W=w0 mm L=l0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL12  N__20 N__2 Subst="MSub1" W=w0 mm L=l0 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 

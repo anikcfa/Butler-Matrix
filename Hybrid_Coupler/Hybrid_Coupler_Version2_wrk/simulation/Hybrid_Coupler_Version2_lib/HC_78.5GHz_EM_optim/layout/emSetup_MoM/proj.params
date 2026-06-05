@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<parameters>
+    <parameter name="w1" value="0.2301"/>
+    <parameter name="l1" value="0.133471"/>
+    <parameter name="w2" value="0.3369"/>
+    <parameter name="l2" value="0.52578"/>
+    <parameter name="lcima" value="0.01"/>
+    <parameter name="lbaixo" value="0.29568"/>
+    <parameter name="lmeio" value="0.16888"/>
+</parameters>

@@ -1,0 +1,30 @@
+
+hpeesofsim (*) 630.shp Jul  1 2025, MINT version 5
+    (64-bit windows built: Tue Jul 01, 2025 18:06:08 -0700)
+
+***** Simulation started at Fri May 29 11:17:33 2026
+      Running on host: "DESKTOP-DDUT25J"
+      In Directory: "C:\Users\henri\Documents\Matriz de Butler\Hybrid_Coupler\Hybrid_Coupler_Version2_wrk\data"
+      Process ID: 14800
+
+
+OPTIM Optim1[1] <Hybrid_Coupler_Version2_lib:Hybrid_Coupler_78.5GHz_EM_optim_2:schematic>  optIter=(0->1000)
+Optim1: Seed = 2008433407
+
+SP Optim1[1].SP1[0] <Hybrid_Coupler_Version2_lib:Hybrid_Coupler_78.5GHz_EM_optim_2:schematic>  optIter=0  freq=(76 GHz->81 GHz)
+
+Iteration/Trial #0:
+  CurrentEF: 0.561038696229083
+  Optimization variables:
+    Hybrid_Coupler_78\.5GHz_EM_Cosimulation_in_Hybrid_Coupler_78\.5GHz_EM_Cosimulation_emCosim.lqw = 525.78e-03
+    Hybrid_Coupler_78\.5GHz_EM_Cosimulation_in_Hybrid_Coupler_78\.5GHz_EM_Cosimulation_emCosim.w0 = 230.1e-03
+    Hybrid_Coupler_78\.5GHz_EM_Cosimulation_in_Hybrid_Coupler_78\.5GHz_EM_Cosimulation_emCosim.wqw = 336.9e-03
+Quasi-Newton optimizer ends after 0 trials and 4 evaluations with EF=5.610e-01
+Optim1[1] terminated due to no more improvement 
+
+SP Optim1[1].FinalAnalysis1[1].SP1[1] <Hybrid_Coupler_Version2_lib:Hybrid_Coupler_78.5GHz_EM_optim_2:schematic>   freq=(76 GHz->81 GHz)
+
+
+Resource usage:
+  Total stopwatch time     =     5.62 seconds.
+

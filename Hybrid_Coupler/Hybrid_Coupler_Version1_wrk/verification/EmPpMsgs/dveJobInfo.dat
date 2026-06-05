@@ -1,5 +1,5 @@
 jobName=EmPpMsgs
 jobType=emprep
-designName=Hybrid_Coupler_lib:Hybrid_Coupler_EM_optim:layout_hpeesofsim
+designName=Hybrid_Coupler_lib:Hybrid_Coupler_V1:layout
 ruleFilePath=
 addInfo="EM preprocessor messages displayed as DRC errors"

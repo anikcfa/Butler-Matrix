@@ -1,0 +1,73 @@
+(resolution 10000)
+(line 255
+  (data 0 -976394 0 -976395)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_1" 126 0 -976394))
+(polygon 255
+  (data -21 -976415 21 -976415 21 -976373 -21 -976373)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_1" 126 0 -976394))
+(line 255
+  (data 301855 -976394 301855 -976395)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_2" 126 301855 -976394))
+(polygon 255
+  (data 301834 -976415 301876 -976415 301876 -976373 301834 -976373)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_2" 126 301855 -976394))
+(line 255
+  (data 301855 105959 301855 105960)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_3" 126 301855 105959))
+(polygon 255
+  (data 301834 105938 301876 105938 301876 105980 301834 105980)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_3" 126 301855 105959))
+(line 255
+  (data 0 105959 0 105960)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_4" 126 0 105959))
+(polygon 255
+  (data -21 105938 21 105938 21 105980 -21 105980)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_4" 126 0 105959))
+(line 255
+  (data -211918 -613549 -211918 -613550)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_5" 126 -211918 -613549))
+(polygon 255
+  (data -211939 -613570 -211897 -613570 -211897 -613528 -211939 -613528)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_5" 126 -211918 -613549))
+(line 255
+  (data -211918 -105959 -211919 -105959)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_6" 126 -211918 -105959))
+(polygon 255
+  (data -211939 -105980 -211897 -105980 -211897 -105938 -211939 -105938)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_6" 126 -211918 -105959))
+(line 255
+  (data 513773 -764476 513774 -764476)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_7" 126 513773 -764476))
+(polygon 255
+  (data 513752 -764497 513794 -764497 513794 -764455 513752 -764455)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_7" 126 513773 -764476))
+(line 255
+  (data 513773 -256886 513773 -256885)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_8" 126 513773 -256886))
+(polygon 255
+  (data 513752 -256907 513794 -256907 513794 -256865 513752 -256865)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_8" 126 513773 -256886))
+(line 255
+  (data -211918 -382847 -211918 -382848)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_9" 126 -211918 -382847))
+(polygon 255
+  (data -211939 -382868 -211897 -382868 -211897 -382826 -211939 -382826)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_9" 126 -211918 -382847))
+(line 255
+  (data 513773 -487588 513773 -487587)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_10" 126 513773 -487588))
+(polygon 255
+  (data 513752 -487609 513794 -487609 513794 -487567 513752 -487567)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_10" 126 513773 -487588))
+(line 255
+  (data -168940 -382847 -168939 -382848)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_11" 126 -168940 -382847))
+(polygon 255
+  (data -168961 -382868 -168919 -382868 -168919 -382826 -168961 -382826)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_11" 126 -168940 -382847))
+(line 255
+  (data 470795 -487588 470794 -487587)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_12" 126 470795 -487588))
+(polygon 255
+  (data 470774 -487609 470816 -487609 470816 -487567 470774 -487567)
+  (label "drc_result/000000/ Layout healing: snapped a vertex/edge to a nearby vertex/edge on STRIP layer <mask 1>_12" 126 470795 -487588))

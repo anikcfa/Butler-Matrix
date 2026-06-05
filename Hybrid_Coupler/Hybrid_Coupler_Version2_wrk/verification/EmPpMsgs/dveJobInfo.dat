@@ -1,0 +1,5 @@
+jobName=EmPpMsgs
+jobType=emprep
+designName=Hybrid_Coupler_Version2_lib:Hybrid_Coupler_78.5GHz:layout
+ruleFilePath=
+addInfo="EM preprocessor messages displayed as DRC errors"
